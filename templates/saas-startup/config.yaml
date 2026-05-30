@@ -1,0 +1,12 @@
+name: saas-startup
+description: Small SaaS startup with modern tech stack
+size: small
+industry: saas
+employee_count: 35
+architecture: monolith
+cloud_provider: AWS
+
+metadata:
+  stage: Series A
+  regions: [us-east-1]
+  compliance: []

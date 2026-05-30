@@ -1,0 +1,12 @@
+name: enterprise-retail
+description: Large retail organization with complex operations
+size: enterprise
+industry: retail
+employee_count: 7500
+architecture: microservices
+cloud_provider: Azure
+
+metadata:
+  store_count: 500
+  regions: [us-east-1, us-west-2, eu-west-1]
+  compliance: [PCI-DSS, SOC2]

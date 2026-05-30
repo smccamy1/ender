@@ -1,0 +1,9 @@
+architecture: hybrid
+cloud_provider: Azure
+description: Regional Insurance Provider
+employee_count: 1200
+industry: insurance
+metadata:
+  created_at: '2025-11-26T17:43:13.277932'
+  custom: true
+size: large
